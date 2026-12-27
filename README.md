@@ -1,23 +1,20 @@
-# Hi, I'm Alae El Barkouki 👋
+![Alae El Barkouki — Software Engineering / Agentic QA](./header.png)
 
-I'm passionate about **Agentic QA**, especially testing journeys that span multiple applications and services.
+**I like chasing the bugs that slip through when every service passes its own tests.**
 
-The part of testing I find most interesting is what happens between systems. A checkout page says the order went through. The payment service agrees. But did the warehouse ever receive it?
+A customer cancels an order. The app confirms it, but the refund never starts. That gap is what draws me to Agentic QA. I want to build an AI agent that follows a single transaction across systems and finds the first step where the actual result differs from what we expected.
 
-### What I want to build
+## Selected work
 
-An AI agent for **cross-system, end-to-end testing**. I want to give it a goal like *“verify that a customer can cancel a paid order”* and have it follow the entire flow.
+<table>
+<tr><td width="30%"><strong><a href="https://github.com/J1HANE/AnonymAI">AnonymAI</a></strong><br><sub>Python · CamemBERT · Gradio</sub></td><td>I compared three ways to mask personal data in French text and worked on hiding Moroccan phone numbers without losing order IDs.</td></tr>
+<tr><td><strong><a href="https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices">Smart Health Nation</a></strong><br><sub>Java · Spring Boot · Kafka</sub></td><td>I connected pharmacy dispensing events to billing through Kafka and helped prepare the services for deployment on Proxmox.</td></tr>
+<tr><td><strong><a href="https://github.com/J1HANE/Meet-UP">Meet-UP</a></strong><br><sub>TypeScript · React · OpenAPI</sub></td><td>I fixed authentication routing and user data persistence, then documented the APIs for the gateway and two backend services.</td></tr>
+<tr><td><strong><a href="https://github.com/J1HANE/Cohabit_vf">Cohabit</a></strong><br><sub>Java · Spring Boot · React</sub></td><td>I built incident tracking for shared homes and wrote tests for initial incident status and contractor phone numbers.</td></tr>
+</table>
 
-```text
-Cancel order  →  Confirm refund  →  Check stock  →  Verify notification
-```
+## My toolkit
 
-If the customer gets a confirmation but the refund never starts, I want the agent to pinpoint where the flow broke and show the evidence a developer needs to reproduce it.
+<img src="./toolkit.png" width="720" alt="Python, Java, TypeScript, Spring Boot, React, Kafka, Docker, SQL Server, SSIS">
 
-### What I'm exploring
-
-- **Test design** · How can an agent find edge cases that a scripted test misses?
-- **Observability** · How can it connect a user action to API calls, events, and logs?
-- **Trust** · How do we check that the agent's verdict is right?
-
-[Connect with me on LinkedIn ↗](https://www.linkedin.com/in/alae-el-barkouki-b1767a2b7/)
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/alae-el-barkouki-b1767a2b7/)**
